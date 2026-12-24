@@ -12,5 +12,5 @@ Get-FileHash .\KiwiTweaks-v2.5.0-Setup.exe -Algorithm SHA256
 ```
 Expected SHA-256 (`v2.5.0`):
 ```text
-efd5381497fe7f096dc8b09931bee65ff09339a8f78c0912fba8f40a5334e677
+3f9317f10710e6359a720a328cb8b6a57a885276cd7e624aae87ef33cd936731
 ```
