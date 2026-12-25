@@ -4,13 +4,13 @@ Official compiled Windows installers and SHA-256 verification checksums for **Ki
 
 - Website: https://www.kiwitweaks.net
 - Direct Download: https://www.kiwitweaks.net/download
-- Latest Release: **v2.5.2**
+- Latest Release: **v2.5.3**
 
 ## Verify Installer Integrity (PowerShell)
 ```powershell
-Get-FileHash .\KiwiTweaks-v2.5.2-Setup.exe -Algorithm SHA256
+Get-FileHash .\KiwiTweaks-v2.5.3-Setup.exe -Algorithm SHA256
 ```
-Expected SHA-256 (`v2.5.2`):
+Expected SHA-256 (`v2.5.3`):
 ```text
-9d0e0077b19042bfb716576b7f12bfde6c02f27e04ccf8d24ee1715f0b1931f8
+c6ff6f68cd2d97074c482725f72d60f5ebbf51e43321b91bf39532508d449577
 ```
