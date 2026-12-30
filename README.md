@@ -2,15 +2,17 @@
 
 Official compiled Windows installers and SHA-256 verification checksums for **KiwiTweaks**.
 
-- Website: https://www.kiwitweaks.net
+- Official Website (sole official domain): https://www.kiwitweaks.net
 - Direct Download: https://www.kiwitweaks.net/download
-- Latest Release: **v2.6.1**
+- Latest Release: **v2.6.2**
+
+> **Notice:** `kiwitweaks.net` is the only official domain for KiwiTweaks. Any other domain is unaffiliated.
 
 ## Verify Installer Integrity (PowerShell)
 ```powershell
-Get-FileHash .\KiwiTweaks-v2.6.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\KiwiTweaks-v2.6.2-Setup.exe -Algorithm SHA256
 ```
-Expected SHA-256 (`v2.6.1`):
+Expected SHA-256 (`v2.6.2`):
 ```text
-b6b3bee7257b11f83a6d7217445da8f5d152934f423acfabf29b475dd70f7b57
+bfd5cac71ed341abbfff704cdde3e709d4fbb37acab07d6143cc10a822d113b1
 ```
